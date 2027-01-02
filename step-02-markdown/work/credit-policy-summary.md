@@ -30,7 +30,7 @@ Rosa is the Finance Manager, Ben the Credit Controller and Amira the Owner. Each
 - 21 days: Ben sends a second reminder, with a statement of the account. (5.1)
 - 35 days: Ben phones the customer's accounts contact. (5.1)
 - 45 days: final notice, signed by Rosa. (5.1)
-- 60 days: Rosa places the account on hold. (5.1)
+- More than 60 days: Rosa places the account on hold. (4.1, 5.1)
 - Draft from the approved templates and check against the ledger before sending. Never send a reminder for an invoice that has been paid, credited or disputed. (5.2)
 - A person reads and sends every customer message. No tool may send a reminder automatically. (5.3)
 
